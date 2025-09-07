@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destiny Mapper - Discover Your Path</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Welcome Screen -->
+        <div id="welcome-screen" class="screen active">
+            <div class="hero">
+                <h1>Destiny Mapper</h1>
+                <p class="tagline">Discover Your Path</p>
+                <div class="description">
+                    <p>Embark on a guided 15-20 minute journey of self-discovery to clarify your purpose and create your personal growth map.</p>
+                    <p>Through our proven <strong>SIDE • STAR • START</strong> framework, you'll gain clarity on:</p>
+                    <ul>
+                        <li><strong>SIDE:</strong> What to set aside - constraints, distractions, limiting habits</li>
+                        <li><strong>STAR:</strong> Where your talents and gifts shine brightest</li>
+                        <li><strong>START:</strong> What to begin developing across all life domains</li>
+                    </ul>
+                    <p>Receive a personalized insights summary delivered to your email.</p>
+                </div>
+                <button id="start-journey" class="btn-primary">Begin Your Journey</button>
+            </div>
+        </div>
+
+        <!-- Email Collection -->
+        <div id="email-screen" class="screen">
+            <div class="form-section">
+                <h2>Let's Get Started</h2>
+                <p>Enter your email to receive your personalized Destiny Map:</p>
+                <form id="email-form">
+                    <input type="email" id="user-email" placeholder="your@email.com" required>
+                    <button type="submit" class="btn-primary">Continue</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Assessment Screens -->
+        <div id="assessment-screen" class="screen">
+            <div class="progress-bar">
+                <div class="progress" id="progress"></div>
+                <span class="progress-text" id="progress-text">1 of 15</span>
+            </div>
+            
+            <div class="question-section">
+                <h2 id="question-title"></h2>
+                <p id="question-text"></p>
+                <div id="question-options" class="options-grid"></div>
+                
+                <div class="navigation">
+                    <button id="prev-btn" class="btn-secondary" disabled>Previous</button>
+                    <button id="next-btn" class="btn-primary" disabled>Next</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="screen">
+            <div class="results-section">
+                <h2>Your Destiny Map</h2>
+                <div class="results-grid">
+                    <div class="result-card side-card">
+                        <h3>SIDE</h3>
+                        <p class="subtitle">Set Aside</p>
+                        <div id="side-results" class="result-content"></div>
+                    </div>
+                    <div class="result-card star-card">
+                        <h3>STAR</h3>
+                        <p class="subtitle">Your Gifts Shine</p>
+                        <div id="star-results" class="result-content"></div>
+                    </div>
+                    <div class="result-card start-card">
+                        <h3>START</h3>
+                        <p class="subtitle">Begin Developing</p>
+                        <div id="start-results" class="result-content"></div>
+                    </div>
+                </div>
+                
+                <div class="email-confirmation">
+                    <p>✉️ A detailed report has been sent to <strong id="user-email-display"></strong></p>
+                    <button id="restart-btn" class="btn-secondary">Take Assessment Again</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

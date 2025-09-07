@@ -1,0 +1,30 @@
+{
+  "name": "destiny-mapper",
+  "version": "1.0.0",
+  "description": "A guided self-discovery assessment tool to help users clarify their purpose and create a personal growth map",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop destiny-mapper",
+    "pm2:restart": "pm2 restart destiny-mapper",
+    "pm2:delete": "pm2 delete destiny-mapper"
+  },
+  "keywords": [
+    "self-discovery",
+    "assessment",
+    "personal-growth",
+    "destiny",
+    "career",
+    "life-purpose"
+  ],
+  "author": "Destiny Mapper Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "pm2": "^6.0.10"
+  }
+}
